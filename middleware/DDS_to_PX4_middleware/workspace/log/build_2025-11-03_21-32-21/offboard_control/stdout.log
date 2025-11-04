@@ -1,0 +1,6 @@
+[ 33%] Building CXX object CMakeFiles/px4_converter_node.dir/src/px4_converter_node.cpp.o
+[ 33%] Built target integration_test_monitor
+[ 41%] Built target demo_publisher_enhanced
+[ 58%] Built target px4_converter_node_simple
+[ 75%] Built target dummy_yaw_publisher
+[ 91%] Built target simple_test_node

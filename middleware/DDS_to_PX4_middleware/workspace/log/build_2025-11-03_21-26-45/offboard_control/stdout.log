@@ -1,0 +1,46 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Found rclcpp: 28.1.12 (/opt/ros/jazzy/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+-- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+-- Found px4_msgs: 2.0.1 (/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/px4_msgs/share/px4_msgs/cmake)
+-- Configuring done (1.3s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/build/offboard_control
+[ 33%] Building CXX object CMakeFiles/simple_test_node.dir/src/simple_test_node.cpp.o
+[ 33%] Building CXX object CMakeFiles/dummy_yaw_publisher.dir/src/dummy_yaw_publisher.cpp.o
+[ 33%] Building CXX object CMakeFiles/demo_publisher_enhanced.dir/src/demo_publisher_enhanced.cpp.o
+[ 33%] Building CXX object CMakeFiles/integration_test_monitor.dir/src/integration_test_monitor.cpp.o
+[ 41%] Building CXX object CMakeFiles/px4_converter_node_simple.dir/src/px4_converter_node_simple.cpp.o
+[ 50%] Building CXX object CMakeFiles/px4_converter_node.dir/src/px4_converter_node.cpp.o
+[ 58%] Linking CXX executable dummy_yaw_publisher
+[ 58%] Built target dummy_yaw_publisher
+[ 66%] Linking CXX executable demo_publisher_enhanced
+[ 66%] Built target demo_publisher_enhanced
+[ 75%] Linking CXX executable simple_test_node
+[ 75%] Built target simple_test_node
+[ 83%] Linking CXX executable px4_converter_node_simple
+[ 83%] Built target px4_converter_node_simple
+[ 91%] Linking CXX executable integration_test_monitor
+[ 91%] Built target integration_test_monitor

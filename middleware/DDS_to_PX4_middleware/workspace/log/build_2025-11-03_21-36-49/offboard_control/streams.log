@@ -1,0 +1,49 @@
+[0.013s] Invoking command in '/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/build/offboard_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/build/offboard_control -- -j12 -l12
+[0.042s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.243s] -- Found rclcpp: 28.1.12 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.273s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.283s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.294s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.308s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.373s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.374s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.446s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.510s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[0.524s] -- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[0.538s] -- Found px4_msgs: 2.0.1 (/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/px4_msgs/share/px4_msgs/cmake)
+[0.643s] -- Configuring done (0.6s)
+[0.669s] -- Generating done (0.0s)
+[0.678s] -- Build files have been written to: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/build/offboard_control
+[0.731s] [ 60%] Built target simple_test_node
+[0.731s] [ 60%] Built target dummy_yaw_publisher
+[0.731s] [ 60%] Built target demo_publisher_enhanced
+[0.732s] [100%] Built target px4_converter_node_simple
+[0.732s] [100%] Built target integration_test_monitor
+[0.745s] Invoked command in '/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/build/offboard_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/build/offboard_control -- -j12 -l12
+[0.756s] Invoking command in '/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/build/offboard_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/build/offboard_control
+[0.765s] -- Install configuration: ""
+[0.765s] -- Installing: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/lib/offboard_control/dummy_yaw_publisher
+[0.767s] -- Set non-toolchain portion of runtime path of "/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/lib/offboard_control/dummy_yaw_publisher" to ""
+[0.767s] -- Installing: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/lib/offboard_control/simple_test_node
+[0.772s] -- Set non-toolchain portion of runtime path of "/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/lib/offboard_control/simple_test_node" to ""
+[0.772s] -- Installing: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/lib/offboard_control/demo_publisher_enhanced
+[0.774s] -- Set non-toolchain portion of runtime path of "/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/lib/offboard_control/demo_publisher_enhanced" to ""
+[0.774s] -- Installing: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/lib/offboard_control/px4_converter_node_simple
+[0.779s] -- Set non-toolchain portion of runtime path of "/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/lib/offboard_control/px4_converter_node_simple" to ""
+[0.779s] -- Installing: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/lib/offboard_control/integration_test_monitor
+[0.787s] -- Set non-toolchain portion of runtime path of "/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/lib/offboard_control/integration_test_monitor" to ""
+[0.787s] -- Installing: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/lib/offboard_control/px4_converter_node.py
+[0.787s] -- Installing: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/share/offboard_control/launch
+[0.787s] -- Installing: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/share/offboard_control/launch/simple_integration_test.launch.py
+[0.787s] -- Installing: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/share/offboard_control/launch/test_with_dummy.launch.py
+[0.788s] -- Installing: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/share/offboard_control/launch/test_local_no_px4.launch.py
+[0.788s] -- Installing: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/share/offboard_control/launch/px4_integration_test.launch.py
+[0.788s] -- Installing: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/share/offboard_control/launch/offboard_yaw_demo.launch.py
+[0.788s] -- Installing: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/share/offboard_control/launch/simple_test.launch.py
+[0.788s] CMake Error at cmake_install.cmake:174 (file):
+[0.789s]   file INSTALL cannot find
+[0.789s]   "/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/src/offboard_control/config":
+[0.789s]   No such file or directory.
+[0.789s] 
+[0.789s] 
+[0.790s] Invoked command in '/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/build/offboard_control' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/build/offboard_control

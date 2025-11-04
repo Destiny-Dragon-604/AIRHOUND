@@ -1,0 +1,88 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-ceea6a144c1e99abb50d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.15"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "offboard_control",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "demo_publisher_enhanced::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-demo_publisher_enhanced-45e9b8fabcf98bb01999.json",
+					"name" : "demo_publisher_enhanced",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dummy_yaw_publisher::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dummy_yaw_publisher-006e2ce4a7e09d463179.json",
+					"name" : "dummy_yaw_publisher",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "offboard_control_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-offboard_control_uninstall-def3796d1e33cd875130.json",
+					"name" : "offboard_control_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-531d18aa45b7c44fcf99.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/build/offboard_control",
+		"source" : "/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/src/offboard_control"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

@@ -1,0 +1,37 @@
+[ 50%] Built target simple_test_node
+[ 50%] Building CXX object CMakeFiles/demo_publisher_enhanced.dir/src/demo_publisher_enhanced.cpp.o
+[ 50%] Built target integration_test_monitor
+[ 90%] Built target px4_converter_node_simple
+[ 90%] Built target dummy_yaw_publisher
+[100%] Linking CXX executable demo_publisher_enhanced
+[100%] Built target demo_publisher_enhanced
+-- Install configuration: ""
+-- Up-to-date: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/lib/offboard_control/dummy_yaw_publisher
+-- Up-to-date: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/lib/offboard_control/simple_test_node
+-- Installing: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/lib/offboard_control/demo_publisher_enhanced
+-- Set non-toolchain portion of runtime path of "/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/lib/offboard_control/demo_publisher_enhanced" to ""
+-- Up-to-date: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/lib/offboard_control/px4_converter_node_simple
+-- Up-to-date: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/lib/offboard_control/integration_test_monitor
+-- Installing: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/lib/offboard_control/px4_converter_node.py
+-- Up-to-date: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/share/offboard_control/launch
+-- Up-to-date: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/share/offboard_control/launch/simple_integration_test.launch.py
+-- Up-to-date: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/share/offboard_control/launch/test_with_dummy.launch.py
+-- Up-to-date: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/share/offboard_control/launch/test_local_no_px4.launch.py
+-- Up-to-date: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/share/offboard_control/launch/px4_integration_test.launch.py
+-- Up-to-date: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/share/offboard_control/launch/offboard_yaw_demo.launch.py
+-- Up-to-date: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/share/offboard_control/launch/simple_test.launch.py
+-- Up-to-date: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/share/ament_index/resource_index/package_run_dependencies/offboard_control
+-- Up-to-date: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/share/ament_index/resource_index/parent_prefix_path/offboard_control
+-- Up-to-date: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/share/offboard_control/environment/ament_prefix_path.sh
+-- Up-to-date: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/share/offboard_control/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/share/offboard_control/environment/path.sh
+-- Up-to-date: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/share/offboard_control/environment/path.dsv
+-- Up-to-date: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/share/offboard_control/local_setup.bash
+-- Up-to-date: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/share/offboard_control/local_setup.sh
+-- Up-to-date: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/share/offboard_control/local_setup.zsh
+-- Up-to-date: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/share/offboard_control/local_setup.dsv
+-- Installing: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/share/offboard_control/package.dsv
+-- Up-to-date: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/share/ament_index/resource_index/packages/offboard_control
+-- Up-to-date: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/share/offboard_control/cmake/offboard_controlConfig.cmake
+-- Up-to-date: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/share/offboard_control/cmake/offboard_controlConfig-version.cmake
+-- Up-to-date: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/share/offboard_control/package.xml

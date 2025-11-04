@@ -1,0 +1,39 @@
+-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found rclcpp: 28.1.12 (/opt/ros/jazzy/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+-- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+-- Found px4_msgs: 2.0.1 (/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/px4_msgs/share/px4_msgs/cmake)
+-- Configuring done (0.6s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/build/offboard_control
+[ 60%] Built target simple_test_node
+[ 60%] Built target dummy_yaw_publisher
+[ 60%] Built target demo_publisher_enhanced
+[100%] Built target px4_converter_node_simple
+[100%] Built target integration_test_monitor
+-- Install configuration: ""
+-- Installing: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/lib/offboard_control/dummy_yaw_publisher
+-- Set non-toolchain portion of runtime path of "/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/lib/offboard_control/dummy_yaw_publisher" to ""
+-- Installing: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/lib/offboard_control/simple_test_node
+-- Set non-toolchain portion of runtime path of "/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/lib/offboard_control/simple_test_node" to ""
+-- Installing: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/lib/offboard_control/demo_publisher_enhanced
+-- Set non-toolchain portion of runtime path of "/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/lib/offboard_control/demo_publisher_enhanced" to ""
+-- Installing: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/lib/offboard_control/px4_converter_node_simple
+-- Set non-toolchain portion of runtime path of "/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/lib/offboard_control/px4_converter_node_simple" to ""
+-- Installing: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/lib/offboard_control/integration_test_monitor
+-- Set non-toolchain portion of runtime path of "/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/lib/offboard_control/integration_test_monitor" to ""
+-- Installing: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/lib/offboard_control/px4_converter_node.py
+-- Installing: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/share/offboard_control/launch
+-- Installing: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/share/offboard_control/launch/simple_integration_test.launch.py
+-- Installing: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/share/offboard_control/launch/test_with_dummy.launch.py
+-- Installing: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/share/offboard_control/launch/test_local_no_px4.launch.py
+-- Installing: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/share/offboard_control/launch/px4_integration_test.launch.py
+-- Installing: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/share/offboard_control/launch/offboard_yaw_demo.launch.py
+-- Installing: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control/share/offboard_control/launch/simple_test.launch.py

@@ -1,0 +1,275 @@
+[0.009s] Invoking command in '/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/build/offboard_control': AMENT_PREFIX_PATH=/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/px4_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/px4_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/src/offboard_control -DCMAKE_INSTALL_PREFIX=/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control
+[0.068s] -- The C compiler identification is GNU 13.3.0
+[0.123s] -- The CXX compiler identification is GNU 13.3.0
+[0.143s] -- Detecting C compiler ABI info
+[0.244s] -- Detecting C compiler ABI info - done
+[0.254s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.254s] -- Detecting C compile features
+[0.255s] -- Detecting C compile features - done
+[0.265s] -- Detecting CXX compiler ABI info
+[0.378s] -- Detecting CXX compiler ABI info - done
+[0.389s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.389s] -- Detecting CXX compile features
+[0.389s] -- Detecting CXX compile features - done
+[0.394s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.558s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.681s] -- Found rclcpp: 28.1.12 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.744s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.763s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.786s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.811s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.913s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.918s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.027s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.051s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[1.078s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.172s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[1.189s] -- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[1.204s] -- Found px4_msgs: 2.0.1 (/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/px4_msgs/share/px4_msgs/cmake)
+[1.312s] -- Configuring done (1.3s)
+[1.339s] -- Generating done (0.0s)
+[1.349s] -- Build files have been written to: /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/build/offboard_control
+[1.360s] Invoked command in '/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/build/offboard_control' returned '0': AMENT_PREFIX_PATH=/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/px4_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/px4_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/src/offboard_control -DCMAKE_INSTALL_PREFIX=/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/offboard_control
+[1.361s] Invoking command in '/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/build/offboard_control': AMENT_PREFIX_PATH=/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/px4_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/px4_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/build/offboard_control -- -j12 -l12
+[1.426s] [ 33%] Building CXX object CMakeFiles/simple_test_node.dir/src/simple_test_node.cpp.o
+[1.426s] [ 33%] Building CXX object CMakeFiles/dummy_yaw_publisher.dir/src/dummy_yaw_publisher.cpp.o
+[1.426s] [ 33%] Building CXX object CMakeFiles/demo_publisher_enhanced.dir/src/demo_publisher_enhanced.cpp.o
+[1.426s] [ 33%] Building CXX object CMakeFiles/integration_test_monitor.dir/src/integration_test_monitor.cpp.o
+[1.428s] [ 41%] Building CXX object CMakeFiles/px4_converter_node_simple.dir/src/px4_converter_node_simple.cpp.o
+[1.428s] [ 50%] Building CXX object CMakeFiles/px4_converter_node.dir/src/px4_converter_node.cpp.o
+[3.545s] In file included from /opt/ros/jazzy/include/rclcpp/rclcpp/topic_statistics/subscription_topic_statistics.hpp:31,
+[3.545s]                  from /opt/ros/jazzy/include/rclcpp/rclcpp/subscription.hpp:50,
+[3.546s]                  from /opt/ros/jazzy/include/rclcpp/rclcpp/any_executable.hpp:25,
+[3.546s]                  from /opt/ros/jazzy/include/rclcpp/rclcpp/memory_strategy.hpp:25,
+[3.546s]                  from /opt/ros/jazzy/include/rclcpp/rclcpp/memory_strategies.hpp:18,
+[3.546s]                  from /opt/ros/jazzy/include/rclcpp/rclcpp/executor_options.hpp:22,
+[3.546s]                  from /opt/ros/jazzy/include/rclcpp/rclcpp/executor.hpp:38,
+[3.546s]                  from /opt/ros/jazzy/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25,
+[3.546s]                  from /opt/ros/jazzy/include/rclcpp/rclcpp/executors.hpp:21,
+[3.546s]                  from /opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:172,
+[3.546s]                  from /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/src/offboard_control/src/px4_converter_node.cpp:1:
+[3.546s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp: In instantiation of ‘class rclcpp::Publisher<px4_msgs::msg::OffboardControlMode>’:
+[3.546s] /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/src/offboard_control/src/px4_converter_node.cpp:238:58:   required from here
+[3.546s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:84:47: error: static assertion failed: given message type is not compatible with ROS and cannot be used with a Publisher
+[3.546s]    84 |     rclcpp::is_ros_compatible_type<MessageT>::value,
+[3.547s]       |                                               ^~~~~
+[3.547s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:84:47: note: ‘rclcpp::is_ros_compatible_type<px4_msgs::msg::OffboardControlMode>::value’ evaluates to false
+[3.550s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp: In instantiation of ‘class rclcpp::Publisher<px4_msgs::msg::TrajectorySetpoint>’:
+[3.550s] /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/src/offboard_control/src/px4_converter_node.cpp:239:57:   required from here
+[3.550s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:84:47: error: static assertion failed: given message type is not compatible with ROS and cannot be used with a Publisher
+[3.550s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:84:47: note: ‘rclcpp::is_ros_compatible_type<px4_msgs::msg::TrajectorySetpoint>::value’ evaluates to false
+[3.554s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp: In instantiation of ‘class rclcpp::Publisher<px4_msgs::msg::VehicleCommand>’:
+[3.554s] /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/src/offboard_control/src/px4_converter_node.cpp:240:53:   required from here
+[3.554s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:84:47: error: static assertion failed: given message type is not compatible with ROS and cannot be used with a Publisher
+[3.554s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:84:47: note: ‘rclcpp::is_ros_compatible_type<px4_msgs::msg::VehicleCommand>::value’ evaluates to false
+[3.606s] /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/src/offboard_control/src/px4_converter_node.cpp: In member function ‘void PX4ConverterNode::publish_offboard_control_mode(uint64_t)’:
+[3.606s] /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/src/offboard_control/src/px4_converter_node.cpp:173:44: error: no matching function for call to ‘rclcpp::Publisher<px4_msgs::msg::OffboardControlMode>::publish(px4_msgs::msg::OffboardControlMode&)’
+[3.606s]   173 |         offboard_control_mode_pub_->publish(msg);
+[3.606s]       |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+[3.606s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:242:3: note: candidate: ‘template<class T> std::enable_if_t<(rosidl_generator_traits::is_message<T>::value && std::is_same<T, typename rclcpp::TypeAdapter<MessageT>::ros_message_type>::value)> rclcpp::Publisher<MessageT, AllocatorT>::publish(std::unique_ptr<T, typename std::conditional<std::is_same<typename std::allocator_traits<typename std::allocator_traits<_Allocator>::rebind_traits<typename rclcpp::TypeAdapter<MessageT, void, void>::ros_message_type>::allocator_type>::rebind_alloc<typename rclcpp::TypeAdapter<MessageT, void, void>::ros_message_type>, std::allocator<typename rclcpp::TypeAdapter<MessageT>::ros_message_type> >::value, std::default_delete<typename rclcpp::TypeAdapter<MessageT>::ros_message_type>, rclcpp::allocator::AllocatorDeleter<typename std::allocator_traits<_Allocator>::rebind_traits<typename rclcpp::TypeAdapter<MessageT, void, void>::ros_message_type>::allocator_type> >::type>) [with MessageT = px4_msgs::msg::OffboardControlMode; AllocatorT = std::allocator<void>]’
+[3.607s]   242 |   publish(std::unique_ptr<T, ROSMessageTypeDeleter> msg)
+[3.607s]       |   ^~~~~~~
+[3.607s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:242:3: note:   template argument deduction/substitution failed:
+[3.607s] /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/src/offboard_control/src/px4_converter_node.cpp:173:44: note:   ‘px4_msgs::msg::OffboardControlMode’ is not derived from ‘std::unique_ptr<T, std::default_delete<px4_msgs::msg::OffboardControlMode> >’
+[3.607s]   173 |         offboard_control_mode_pub_->publish(msg);
+[3.607s]       |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+[3.607s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:296:3: note: candidate: ‘template<class T> std::enable_if_t<(rosidl_generator_traits::is_message<T>::value && std::is_same<T, typename rclcpp::TypeAdapter<MessageT>::ros_message_type>::value)> rclcpp::Publisher<MessageT, AllocatorT>::publish(const T&) [with MessageT = px4_msgs::msg::OffboardControlMode; AllocatorT = std::allocator<void>]’
+[3.607s]   296 |   publish(const T & msg)
+[3.607s]       |   ^~~~~~~
+[3.607s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:296:3: note:   template argument deduction/substitution failed:
+[3.607s] In file included from /usr/include/c++/13/bits/move.h:37,
+[3.608s]                  from /usr/include/c++/13/bits/new_allocator.h:36,
+[3.608s]                  from /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h:33,
+[3.608s]                  from /usr/include/c++/13/bits/allocator.h:46,
+[3.608s]                  from /usr/include/c++/13/memory:65,
+[3.608s]                  from /opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:169:
+[3.608s] /usr/include/c++/13/type_traits: In substitution of ‘template<bool _Cond, class _Tp> using std::enable_if_t = typename std::enable_if::type [with bool _Cond = false; _Tp = void]’:
+[3.608s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:296:3:   required by substitution of ‘template<class T> std::enable_if_t<(rosidl_generator_traits::is_message<T>::value && std::is_same<T, px4_msgs::msg::OffboardControlMode>::value), void> rclcpp::Publisher<px4_msgs::msg::OffboardControlMode>::publish(const T&) [with T = px4_msgs::msg::OffboardControlMode]’
+[3.608s] /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/src/offboard_control/src/px4_converter_node.cpp:173:44:   required from here
+[3.608s] /usr/include/c++/13/type_traits:2610:11: error: no type named ‘type’ in ‘struct std::enable_if<false, void>’
+[3.608s]  2610 |     using enable_if_t = typename enable_if<_Cond, _Tp>::type;
+[3.608s]       |           ^~~~~~~~~~~
+[3.609s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:326:3: note: candidate: ‘template<class T> std::enable_if_t<(typename rclcpp::TypeAdapter<MessageT>::is_specialized::value && std::is_same<T, typename rclcpp::TypeAdapter<MessageT>::custom_type>::value)> rclcpp::Publisher<MessageT, AllocatorT>::publish(std::unique_ptr<T, typename std::conditional<std::is_same<typename std::allocator_traits<typename std::allocator_traits<_Allocator>::rebind_traits<typename rclcpp::TypeAdapter<MessageT, void, void>::custom_type>::allocator_type>::rebind_alloc<typename rclcpp::TypeAdapter<MessageT, void, void>::custom_type>, std::allocator<typename rclcpp::TypeAdapter<MessageT>::custom_type> >::value, std::default_delete<typename rclcpp::TypeAdapter<MessageT>::custom_type>, rclcpp::allocator::AllocatorDeleter<typename std::allocator_traits<_Allocator>::rebind_traits<typename rclcpp::TypeAdapter<MessageT, void, void>::custom_type>::allocator_type> >::type>) [with MessageT = px4_msgs::msg::OffboardControlMode; AllocatorT = std::allocator<void>]’
+[3.609s]   326 |   publish(std::unique_ptr<T, PublishedTypeDeleter> msg)
+[3.609s]       |   ^~~~~~~
+[3.609s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:326:3: note:   template argument deduction/substitution failed:
+[3.609s] /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/src/offboard_control/src/px4_converter_node.cpp:173:44: note:   ‘px4_msgs::msg::OffboardControlMode’ is not derived from ‘std::unique_ptr<T, std::default_delete<px4_msgs::msg::OffboardControlMode> >’
+[3.610s]   173 |         offboard_control_mode_pub_->publish(msg);
+[3.610s]       |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+[3.610s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:376:3: note: candidate: ‘template<class T> std::enable_if_t<(typename rclcpp::TypeAdapter<MessageT>::is_specialized::value && std::is_same<T, typename rclcpp::TypeAdapter<MessageT>::custom_type>::value)> rclcpp::Publisher<MessageT, AllocatorT>::publish(const T&) [with MessageT = px4_msgs::msg::OffboardControlMode; AllocatorT = std::allocator<void>]’
+[3.610s]   376 |   publish(const T & msg)
+[3.610s]       |   ^~~~~~~
+[3.610s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:376:3: note:   template argument deduction/substitution failed:
+[3.611s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:394:3: note: candidate: ‘void rclcpp::Publisher<MessageT, AllocatorT>::publish(const rcl_serialized_message_t&) [with MessageT = px4_msgs::msg::OffboardControlMode; AllocatorT = std::allocator<void>; rcl_serialized_message_t = rcutils_uint8_array_s]’
+[3.611s]   394 |   publish(const rcl_serialized_message_t & serialized_msg)
+[3.611s]       |   ^~~~~~~
+[3.611s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:394:44: note:   no known conversion for argument 1 from ‘px4_msgs::msg::OffboardControlMode’ to ‘const rcl_serialized_message_t&’ {aka ‘const rcutils_uint8_array_s&’}
+[3.611s]   394 |   publish(const rcl_serialized_message_t & serialized_msg)
+[3.611s]       |           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+[3.611s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:400:3: note: candidate: ‘void rclcpp::Publisher<MessageT, AllocatorT>::publish(const rclcpp::SerializedMessage&) [with MessageT = px4_msgs::msg::OffboardControlMode; AllocatorT = std::allocator<void>]’
+[3.611s]   400 |   publish(const SerializedMessage & serialized_msg)
+[3.611s]       |   ^~~~~~~
+[3.611s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:400:37: note:   no known conversion for argument 1 from ‘px4_msgs::msg::OffboardControlMode’ to ‘const rclcpp::SerializedMessage&’
+[3.611s]   400 |   publish(const SerializedMessage & serialized_msg)
+[3.612s]       |           ~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+[3.612s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:414:3: note: candidate: ‘void rclcpp::Publisher<MessageT, AllocatorT>::publish(rclcpp::LoanedMessage<typename rclcpp::TypeAdapter<MessageT>::ros_message_type, AllocatorT>&&) [with MessageT = px4_msgs::msg::OffboardControlMode; AllocatorT = std::allocator<void>; typename rclcpp::TypeAdapter<MessageT>::ros_message_type = px4_msgs::msg::OffboardControlMode]’
+[3.612s]   414 |   publish(rclcpp::LoanedMessage<ROSMessageType, AllocatorT> && loaned_msg)
+[3.612s]       |   ^~~~~~~
+[3.612s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:414:64: note:   no known conversion for argument 1 from ‘px4_msgs::msg::OffboardControlMode’ to ‘rclcpp::LoanedMessage<px4_msgs::msg::OffboardControlMode, std::allocator<void> >&&’
+[3.612s]   414 |   publish(rclcpp::LoanedMessage<ROSMessageType, AllocatorT> && loaned_msg)
+[3.612s]       |           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~
+[3.612s] /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/src/offboard_control/src/px4_converter_node.cpp: In member function ‘void PX4ConverterNode::publish_trajectory_setpoint(uint64_t)’:
+[3.612s] /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/src/offboard_control/src/px4_converter_node.cpp:189:42: error: no matching function for call to ‘rclcpp::Publisher<px4_msgs::msg::TrajectorySetpoint>::publish(px4_msgs::msg::TrajectorySetpoint&)’
+[3.612s]   189 |         trajectory_setpoint_pub_->publish(msg);
+[3.612s]       |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+[3.612s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:242:3: note: candidate: ‘template<class T> std::enable_if_t<(rosidl_generator_traits::is_message<T>::value && std::is_same<T, typename rclcpp::TypeAdapter<MessageT>::ros_message_type>::value)> rclcpp::Publisher<MessageT, AllocatorT>::publish(std::unique_ptr<T, typename std::conditional<std::is_same<typename std::allocator_traits<typename std::allocator_traits<_Allocator>::rebind_traits<typename rclcpp::TypeAdapter<MessageT, void, void>::ros_message_type>::allocator_type>::rebind_alloc<typename rclcpp::TypeAdapter<MessageT, void, void>::ros_message_type>, std::allocator<typename rclcpp::TypeAdapter<MessageT>::ros_message_type> >::value, std::default_delete<typename rclcpp::TypeAdapter<MessageT>::ros_message_type>, rclcpp::allocator::AllocatorDeleter<typename std::allocator_traits<_Allocator>::rebind_traits<typename rclcpp::TypeAdapter<MessageT, void, void>::ros_message_type>::allocator_type> >::type>) [with MessageT = px4_msgs::msg::TrajectorySetpoint; AllocatorT = std::allocator<void>]’
+[3.613s]   242 |   publish(std::unique_ptr<T, ROSMessageTypeDeleter> msg)
+[3.613s]       |   ^~~~~~~
+[3.613s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:242:3: note:   template argument deduction/substitution failed:
+[3.613s] /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/src/offboard_control/src/px4_converter_node.cpp:189:42: note:   ‘px4_msgs::msg::TrajectorySetpoint’ is not derived from ‘std::unique_ptr<T, std::default_delete<px4_msgs::msg::TrajectorySetpoint> >’
+[3.614s]   189 |         trajectory_setpoint_pub_->publish(msg);
+[3.614s]       |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+[3.614s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:296:3: note: candidate: ‘template<class T> std::enable_if_t<(rosidl_generator_traits::is_message<T>::value && std::is_same<T, typename rclcpp::TypeAdapter<MessageT>::ros_message_type>::value)> rclcpp::Publisher<MessageT, AllocatorT>::publish(const T&) [with MessageT = px4_msgs::msg::TrajectorySetpoint; AllocatorT = std::allocator<void>]’
+[3.614s]   296 |   publish(const T & msg)
+[3.614s]       |   ^~~~~~~
+[3.614s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:296:3: note:   template argument deduction/substitution failed:
+[3.614s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:326:3: note: candidate: ‘template<class T> std::enable_if_t<(typename rclcpp::TypeAdapter<MessageT>::is_specialized::value && std::is_same<T, typename rclcpp::TypeAdapter<MessageT>::custom_type>::value)> rclcpp::Publisher<MessageT, AllocatorT>::publish(std::unique_ptr<T, typename std::conditional<std::is_same<typename std::allocator_traits<typename std::allocator_traits<_Allocator>::rebind_traits<typename rclcpp::TypeAdapter<MessageT, void, void>::custom_type>::allocator_type>::rebind_alloc<typename rclcpp::TypeAdapter<MessageT, void, void>::custom_type>, std::allocator<typename rclcpp::TypeAdapter<MessageT>::custom_type> >::value, std::default_delete<typename rclcpp::TypeAdapter<MessageT>::custom_type>, rclcpp::allocator::AllocatorDeleter<typename std::allocator_traits<_Allocator>::rebind_traits<typename rclcpp::TypeAdapter<MessageT, void, void>::custom_type>::allocator_type> >::type>) [with MessageT = px4_msgs::msg::TrajectorySetpoint; AllocatorT = std::allocator<void>]’
+[3.614s]   326 |   publish(std::unique_ptr<T, PublishedTypeDeleter> msg)
+[3.614s]       |   ^~~~~~~
+[3.614s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:326:3: note:   template argument deduction/substitution failed:
+[3.615s] /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/src/offboard_control/src/px4_converter_node.cpp:189:42: note:   ‘px4_msgs::msg::TrajectorySetpoint’ is not derived from ‘std::unique_ptr<T, std::default_delete<px4_msgs::msg::TrajectorySetpoint> >’
+[3.615s]   189 |         trajectory_setpoint_pub_->publish(msg);
+[3.615s]       |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+[3.615s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:376:3: note: candidate: ‘template<class T> std::enable_if_t<(typename rclcpp::TypeAdapter<MessageT>::is_specialized::value && std::is_same<T, typename rclcpp::TypeAdapter<MessageT>::custom_type>::value)> rclcpp::Publisher<MessageT, AllocatorT>::publish(const T&) [with MessageT = px4_msgs::msg::TrajectorySetpoint; AllocatorT = std::allocator<void>]’
+[3.615s]   376 |   publish(const T & msg)
+[3.615s]       |   ^~~~~~~
+[3.615s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:376:3: note:   template argument deduction/substitution failed:
+[3.615s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:394:3: note: candidate: ‘void rclcpp::Publisher<MessageT, AllocatorT>::publish(const rcl_serialized_message_t&) [with MessageT = px4_msgs::msg::TrajectorySetpoint; AllocatorT = std::allocator<void>; rcl_serialized_message_t = rcutils_uint8_array_s]’
+[3.615s]   394 |   publish(const rcl_serialized_message_t & serialized_msg)
+[3.615s]       |   ^~~~~~~
+[3.615s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:394:44: note:   no known conversion for argument 1 from ‘px4_msgs::msg::TrajectorySetpoint’ to ‘const rcl_serialized_message_t&’ {aka ‘const rcutils_uint8_array_s&’}
+[3.616s]   394 |   publish(const rcl_serialized_message_t & serialized_msg)
+[3.616s]       |           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+[3.616s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:400:3: note: candidate: ‘void rclcpp::Publisher<MessageT, AllocatorT>::publish(const rclcpp::SerializedMessage&) [with MessageT = px4_msgs::msg::TrajectorySetpoint; AllocatorT = std::allocator<void>]’
+[3.616s]   400 |   publish(const SerializedMessage & serialized_msg)
+[3.616s]       |   ^~~~~~~
+[3.616s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:400:37: note:   no known conversion for argument 1 from ‘px4_msgs::msg::TrajectorySetpoint’ to ‘const rclcpp::SerializedMessage&’
+[3.616s]   400 |   publish(const SerializedMessage & serialized_msg)
+[3.617s]       |           ~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+[3.617s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:414:3: note: candidate: ‘void rclcpp::Publisher<MessageT, AllocatorT>::publish(rclcpp::LoanedMessage<typename rclcpp::TypeAdapter<MessageT>::ros_message_type, AllocatorT>&&) [with MessageT = px4_msgs::msg::TrajectorySetpoint; AllocatorT = std::allocator<void>; typename rclcpp::TypeAdapter<MessageT>::ros_message_type = px4_msgs::msg::TrajectorySetpoint]’
+[3.617s]   414 |   publish(rclcpp::LoanedMessage<ROSMessageType, AllocatorT> && loaned_msg)
+[3.617s]       |   ^~~~~~~
+[3.617s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:414:64: note:   no known conversion for argument 1 from ‘px4_msgs::msg::TrajectorySetpoint’ to ‘rclcpp::LoanedMessage<px4_msgs::msg::TrajectorySetpoint, std::allocator<void> >&&’
+[3.617s]   414 |   publish(rclcpp::LoanedMessage<ROSMessageType, AllocatorT> && loaned_msg)
+[3.617s]       |           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~
+[3.617s] /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/src/offboard_control/src/px4_converter_node.cpp: In member function ‘void PX4ConverterNode::send_arm_command(uint64_t)’:
+[3.617s] /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/src/offboard_control/src/px4_converter_node.cpp:205:38: error: no matching function for call to ‘rclcpp::Publisher<px4_msgs::msg::VehicleCommand>::publish(px4_msgs::msg::VehicleCommand&)’
+[3.618s]   205 |         vehicle_command_pub_->publish(msg);
+[3.618s]       |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+[3.618s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:242:3: note: candidate: ‘template<class T> std::enable_if_t<(rosidl_generator_traits::is_message<T>::value && std::is_same<T, typename rclcpp::TypeAdapter<MessageT>::ros_message_type>::value)> rclcpp::Publisher<MessageT, AllocatorT>::publish(std::unique_ptr<T, typename std::conditional<std::is_same<typename std::allocator_traits<typename std::allocator_traits<_Allocator>::rebind_traits<typename rclcpp::TypeAdapter<MessageT, void, void>::ros_message_type>::allocator_type>::rebind_alloc<typename rclcpp::TypeAdapter<MessageT, void, void>::ros_message_type>, std::allocator<typename rclcpp::TypeAdapter<MessageT>::ros_message_type> >::value, std::default_delete<typename rclcpp::TypeAdapter<MessageT>::ros_message_type>, rclcpp::allocator::AllocatorDeleter<typename std::allocator_traits<_Allocator>::rebind_traits<typename rclcpp::TypeAdapter<MessageT, void, void>::ros_message_type>::allocator_type> >::type>) [with MessageT = px4_msgs::msg::VehicleCommand; AllocatorT = std::allocator<void>]’
+[3.618s]   242 |   publish(std::unique_ptr<T, ROSMessageTypeDeleter> msg)
+[3.618s]       |   ^~~~~~~
+[3.618s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:242:3: note:   template argument deduction/substitution failed:
+[3.618s] /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/src/offboard_control/src/px4_converter_node.cpp:205:38: note:   ‘px4_msgs::msg::VehicleCommand’ is not derived from ‘std::unique_ptr<T, std::default_delete<px4_msgs::msg::VehicleCommand> >’
+[3.618s]   205 |         vehicle_command_pub_->publish(msg);
+[3.618s]       |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+[3.618s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:296:3: note: candidate: ‘template<class T> std::enable_if_t<(rosidl_generator_traits::is_message<T>::value && std::is_same<T, typename rclcpp::TypeAdapter<MessageT>::ros_message_type>::value)> rclcpp::Publisher<MessageT, AllocatorT>::publish(const T&) [with MessageT = px4_msgs::msg::VehicleCommand; AllocatorT = std::allocator<void>]’
+[3.618s]   296 |   publish(const T & msg)
+[3.619s]       |   ^~~~~~~
+[3.619s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:296:3: note:   template argument deduction/substitution failed:
+[3.619s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:326:3: note: candidate: ‘template<class T> std::enable_if_t<(typename rclcpp::TypeAdapter<MessageT>::is_specialized::value && std::is_same<T, typename rclcpp::TypeAdapter<MessageT>::custom_type>::value)> rclcpp::Publisher<MessageT, AllocatorT>::publish(std::unique_ptr<T, typename std::conditional<std::is_same<typename std::allocator_traits<typename std::allocator_traits<_Allocator>::rebind_traits<typename rclcpp::TypeAdapter<MessageT, void, void>::custom_type>::allocator_type>::rebind_alloc<typename rclcpp::TypeAdapter<MessageT, void, void>::custom_type>, std::allocator<typename rclcpp::TypeAdapter<MessageT>::custom_type> >::value, std::default_delete<typename rclcpp::TypeAdapter<MessageT>::custom_type>, rclcpp::allocator::AllocatorDeleter<typename std::allocator_traits<_Allocator>::rebind_traits<typename rclcpp::TypeAdapter<MessageT, void, void>::custom_type>::allocator_type> >::type>) [with MessageT = px4_msgs::msg::VehicleCommand; AllocatorT = std::allocator<void>]’
+[3.619s]   326 |   publish(std::unique_ptr<T, PublishedTypeDeleter> msg)
+[3.619s]       |   ^~~~~~~
+[3.619s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:326:3: note:   template argument deduction/substitution failed:
+[3.619s] /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/src/offboard_control/src/px4_converter_node.cpp:205:38: note:   ‘px4_msgs::msg::VehicleCommand’ is not derived from ‘std::unique_ptr<T, std::default_delete<px4_msgs::msg::VehicleCommand> >’
+[3.619s]   205 |         vehicle_command_pub_->publish(msg);
+[3.619s]       |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+[3.619s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:376:3: note: candidate: ‘template<class T> std::enable_if_t<(typename rclcpp::TypeAdapter<MessageT>::is_specialized::value && std::is_same<T, typename rclcpp::TypeAdapter<MessageT>::custom_type>::value)> rclcpp::Publisher<MessageT, AllocatorT>::publish(const T&) [with MessageT = px4_msgs::msg::VehicleCommand; AllocatorT = std::allocator<void>]’
+[3.619s]   376 |   publish(const T & msg)
+[3.620s]       |   ^~~~~~~
+[3.620s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:376:3: note:   template argument deduction/substitution failed:
+[3.620s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:394:3: note: candidate: ‘void rclcpp::Publisher<MessageT, AllocatorT>::publish(const rcl_serialized_message_t&) [with MessageT = px4_msgs::msg::VehicleCommand; AllocatorT = std::allocator<void>; rcl_serialized_message_t = rcutils_uint8_array_s]’
+[3.620s]   394 |   publish(const rcl_serialized_message_t & serialized_msg)
+[3.620s]       |   ^~~~~~~
+[3.620s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:394:44: note:   no known conversion for argument 1 from ‘px4_msgs::msg::VehicleCommand’ to ‘const rcl_serialized_message_t&’ {aka ‘const rcutils_uint8_array_s&’}
+[3.620s]   394 |   publish(const rcl_serialized_message_t & serialized_msg)
+[3.620s]       |           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+[3.620s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:400:3: note: candidate: ‘void rclcpp::Publisher<MessageT, AllocatorT>::publish(const rclcpp::SerializedMessage&) [with MessageT = px4_msgs::msg::VehicleCommand; AllocatorT = std::allocator<void>]’
+[3.620s]   400 |   publish(const SerializedMessage & serialized_msg)
+[3.620s]       |   ^~~~~~~
+[3.620s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:400:37: note:   no known conversion for argument 1 from ‘px4_msgs::msg::VehicleCommand’ to ‘const rclcpp::SerializedMessage&’
+[3.621s]   400 |   publish(const SerializedMessage & serialized_msg)
+[3.621s]       |           ~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+[3.621s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:414:3: note: candidate: ‘void rclcpp::Publisher<MessageT, AllocatorT>::publish(rclcpp::LoanedMessage<typename rclcpp::TypeAdapter<MessageT>::ros_message_type, AllocatorT>&&) [with MessageT = px4_msgs::msg::VehicleCommand; AllocatorT = std::allocator<void>; typename rclcpp::TypeAdapter<MessageT>::ros_message_type = px4_msgs::msg::VehicleCommand]’
+[3.621s]   414 |   publish(rclcpp::LoanedMessage<ROSMessageType, AllocatorT> && loaned_msg)
+[3.621s]       |   ^~~~~~~
+[3.621s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:414:64: note:   no known conversion for argument 1 from ‘px4_msgs::msg::VehicleCommand’ to ‘rclcpp::LoanedMessage<px4_msgs::msg::VehicleCommand, std::allocator<void> >&&’
+[3.621s]   414 |   publish(rclcpp::LoanedMessage<ROSMessageType, AllocatorT> && loaned_msg)
+[3.621s]       |           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~
+[3.621s] /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/src/offboard_control/src/px4_converter_node.cpp: In member function ‘void PX4ConverterNode::send_offboard_command(uint64_t)’:
+[3.621s] /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/src/offboard_control/src/px4_converter_node.cpp:221:38: error: no matching function for call to ‘rclcpp::Publisher<px4_msgs::msg::VehicleCommand>::publish(px4_msgs::msg::VehicleCommand&)’
+[3.621s]   221 |         vehicle_command_pub_->publish(msg);
+[3.622s]       |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+[3.622s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:242:3: note: candidate: ‘template<class T> std::enable_if_t<(rosidl_generator_traits::is_message<T>::value && std::is_same<T, typename rclcpp::TypeAdapter<MessageT>::ros_message_type>::value)> rclcpp::Publisher<MessageT, AllocatorT>::publish(std::unique_ptr<T, typename std::conditional<std::is_same<typename std::allocator_traits<typename std::allocator_traits<_Allocator>::rebind_traits<typename rclcpp::TypeAdapter<MessageT, void, void>::ros_message_type>::allocator_type>::rebind_alloc<typename rclcpp::TypeAdapter<MessageT, void, void>::ros_message_type>, std::allocator<typename rclcpp::TypeAdapter<MessageT>::ros_message_type> >::value, std::default_delete<typename rclcpp::TypeAdapter<MessageT>::ros_message_type>, rclcpp::allocator::AllocatorDeleter<typename std::allocator_traits<_Allocator>::rebind_traits<typename rclcpp::TypeAdapter<MessageT, void, void>::ros_message_type>::allocator_type> >::type>) [with MessageT = px4_msgs::msg::VehicleCommand; AllocatorT = std::allocator<void>]’
+[3.622s]   242 |   publish(std::unique_ptr<T, ROSMessageTypeDeleter> msg)
+[3.622s]       |   ^~~~~~~
+[3.622s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:242:3: note:   template argument deduction/substitution failed:
+[3.622s] /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/src/offboard_control/src/px4_converter_node.cpp:221:38: note:   ‘px4_msgs::msg::VehicleCommand’ is not derived from ‘std::unique_ptr<T, std::default_delete<px4_msgs::msg::VehicleCommand> >’
+[3.622s]   221 |         vehicle_command_pub_->publish(msg);
+[3.622s]       |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+[3.622s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:296:3: note: candidate: ‘template<class T> std::enable_if_t<(rosidl_generator_traits::is_message<T>::value && std::is_same<T, typename rclcpp::TypeAdapter<MessageT>::ros_message_type>::value)> rclcpp::Publisher<MessageT, AllocatorT>::publish(const T&) [with MessageT = px4_msgs::msg::VehicleCommand; AllocatorT = std::allocator<void>]’
+[3.622s]   296 |   publish(const T & msg)
+[3.623s]       |   ^~~~~~~
+[3.623s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:296:3: note:   template argument deduction/substitution failed:
+[3.623s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:326:3: note: candidate: ‘template<class T> std::enable_if_t<(typename rclcpp::TypeAdapter<MessageT>::is_specialized::value && std::is_same<T, typename rclcpp::TypeAdapter<MessageT>::custom_type>::value)> rclcpp::Publisher<MessageT, AllocatorT>::publish(std::unique_ptr<T, typename std::conditional<std::is_same<typename std::allocator_traits<typename std::allocator_traits<_Allocator>::rebind_traits<typename rclcpp::TypeAdapter<MessageT, void, void>::custom_type>::allocator_type>::rebind_alloc<typename rclcpp::TypeAdapter<MessageT, void, void>::custom_type>, std::allocator<typename rclcpp::TypeAdapter<MessageT>::custom_type> >::value, std::default_delete<typename rclcpp::TypeAdapter<MessageT>::custom_type>, rclcpp::allocator::AllocatorDeleter<typename std::allocator_traits<_Allocator>::rebind_traits<typename rclcpp::TypeAdapter<MessageT, void, void>::custom_type>::allocator_type> >::type>) [with MessageT = px4_msgs::msg::VehicleCommand; AllocatorT = std::allocator<void>]’
+[3.623s]   326 |   publish(std::unique_ptr<T, PublishedTypeDeleter> msg)
+[3.623s]       |   ^~~~~~~
+[3.623s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:326:3: note:   template argument deduction/substitution failed:
+[3.623s] /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/src/offboard_control/src/px4_converter_node.cpp:221:38: note:   ‘px4_msgs::msg::VehicleCommand’ is not derived from ‘std::unique_ptr<T, std::default_delete<px4_msgs::msg::VehicleCommand> >’
+[3.623s]   221 |         vehicle_command_pub_->publish(msg);
+[3.624s]       |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+[3.624s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:376:3: note: candidate: ‘template<class T> std::enable_if_t<(typename rclcpp::TypeAdapter<MessageT>::is_specialized::value && std::is_same<T, typename rclcpp::TypeAdapter<MessageT>::custom_type>::value)> rclcpp::Publisher<MessageT, AllocatorT>::publish(const T&) [with MessageT = px4_msgs::msg::VehicleCommand; AllocatorT = std::allocator<void>]’
+[3.624s]   376 |   publish(const T & msg)
+[3.624s]       |   ^~~~~~~
+[3.624s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:376:3: note:   template argument deduction/substitution failed:
+[3.624s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:394:3: note: candidate: ‘void rclcpp::Publisher<MessageT, AllocatorT>::publish(const rcl_serialized_message_t&) [with MessageT = px4_msgs::msg::VehicleCommand; AllocatorT = std::allocator<void>; rcl_serialized_message_t = rcutils_uint8_array_s]’
+[3.624s]   394 |   publish(const rcl_serialized_message_t & serialized_msg)
+[3.624s]       |   ^~~~~~~
+[3.624s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:394:44: note:   no known conversion for argument 1 from ‘px4_msgs::msg::VehicleCommand’ to ‘const rcl_serialized_message_t&’ {aka ‘const rcutils_uint8_array_s&’}
+[3.625s]   394 |   publish(const rcl_serialized_message_t & serialized_msg)
+[3.625s]       |           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+[3.625s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:400:3: note: candidate: ‘void rclcpp::Publisher<MessageT, AllocatorT>::publish(const rclcpp::SerializedMessage&) [with MessageT = px4_msgs::msg::VehicleCommand; AllocatorT = std::allocator<void>]’
+[3.625s]   400 |   publish(const SerializedMessage & serialized_msg)
+[3.625s]       |   ^~~~~~~
+[3.625s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:400:37: note:   no known conversion for argument 1 from ‘px4_msgs::msg::VehicleCommand’ to ‘const rclcpp::SerializedMessage&’
+[3.625s]   400 |   publish(const SerializedMessage & serialized_msg)
+[3.625s]       |           ~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+[3.625s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:414:3: note: candidate: ‘void rclcpp::Publisher<MessageT, AllocatorT>::publish(rclcpp::LoanedMessage<typename rclcpp::TypeAdapter<MessageT>::ros_message_type, AllocatorT>&&) [with MessageT = px4_msgs::msg::VehicleCommand; AllocatorT = std::allocator<void>; typename rclcpp::TypeAdapter<MessageT>::ros_message_type = px4_msgs::msg::VehicleCommand]’
+[3.625s]   414 |   publish(rclcpp::LoanedMessage<ROSMessageType, AllocatorT> && loaned_msg)
+[3.625s]       |   ^~~~~~~
+[3.626s] /opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:414:64: note:   no known conversion for argument 1 from ‘px4_msgs::msg::VehicleCommand’ to ‘rclcpp::LoanedMessage<px4_msgs::msg::VehicleCommand, std::allocator<void> >&&’
+[3.626s]   414 |   publish(rclcpp::LoanedMessage<ROSMessageType, AllocatorT> && loaned_msg)
+[3.626s]       |           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~
+[3.751s] /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/src/offboard_control/src/integration_test_monitor.cpp: In instantiation of ‘void IntegrationTestMonitor::track_message(const std::string&, const T&) [with T = double; std::string = std::__cxx11::basic_string<char>]’:
+[3.751s] /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/src/offboard_control/src/integration_test_monitor.cpp:54:30:   required from here
+[3.751s] /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/src/offboard_control/src/integration_test_monitor.cpp:76:59: warning: unused parameter ‘data’ [-Wunused-parameter]
+[3.751s]    76 |     void track_message(const std::string& topic, const T& data) {
+[3.751s]       |                                                  ~~~~~~~~~^~~~
+[3.753s] /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/src/offboard_control/src/integration_test_monitor.cpp: In instantiation of ‘void IntegrationTestMonitor::track_message(const std::string&, const T&) [with T = std::__cxx11::basic_string<char>; std::string = std::__cxx11::basic_string<char>]’:
+[3.753s] /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/src/offboard_control/src/integration_test_monitor.cpp:63:30:   required from here
+[3.753s] /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/src/offboard_control/src/integration_test_monitor.cpp:76:59: warning: unused parameter ‘data’ [-Wunused-parameter]
+[5.558s] [ 58%] Linking CXX executable dummy_yaw_publisher
+[5.770s] [ 58%] Built target dummy_yaw_publisher
+[5.927s] gmake[2]: *** [CMakeFiles/px4_converter_node.dir/build.make:76: CMakeFiles/px4_converter_node.dir/src/px4_converter_node.cpp.o] Error 1
+[5.927s] gmake[1]: *** [CMakeFiles/Makefile2:277: CMakeFiles/px4_converter_node.dir/all] Error 2
+[5.927s] gmake[1]: *** Waiting for unfinished jobs....
+[6.605s] [ 66%] Linking CXX executable demo_publisher_enhanced
+[6.819s] [ 66%] Built target demo_publisher_enhanced
+[8.901s] [ 75%] Linking CXX executable simple_test_node
+[9.186s] [ 75%] Built target simple_test_node
+[9.494s] [ 83%] Linking CXX executable px4_converter_node_simple
+[9.824s] [ 83%] Built target px4_converter_node_simple
+[10.549s] [ 91%] Linking CXX executable integration_test_monitor
+[10.877s] [ 91%] Built target integration_test_monitor
+[10.879s] gmake: *** [Makefile:146: all] Error 2
+[10.881s] Invoked command in '/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/build/offboard_control' returned '2': AMENT_PREFIX_PATH=/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/px4_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/install/px4_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/build/offboard_control -- -j12 -l12

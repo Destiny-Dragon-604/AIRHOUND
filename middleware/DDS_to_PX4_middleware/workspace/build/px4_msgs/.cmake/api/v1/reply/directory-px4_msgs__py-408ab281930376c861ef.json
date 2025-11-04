@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "px4_msgs__py",
+		"source" : "/home/lucca/PX4-Autopilot/airhound/DDS_to_PX4_middleware/workspace/build/px4_msgs/px4_msgs__py"
+	}
+}
