@@ -16,6 +16,7 @@
 /home/lucca/AIRHOUND/install/offboard_control/share/offboard_control/launch/simple_test.launch.py
 /home/lucca/AIRHOUND/install/offboard_control/share/offboard_control/config/px4_params.yaml
 /home/lucca/AIRHOUND/install/offboard_control/share/offboard_control/config/ethernet_config.yaml
+/home/lucca/AIRHOUND/install/offboard_control/lib/offboard_control/px4_converter_node.py
 /home/lucca/AIRHOUND/install/offboard_control/share/ament_index/resource_index/package_run_dependencies/offboard_control
 /home/lucca/AIRHOUND/install/offboard_control/share/ament_index/resource_index/parent_prefix_path/offboard_control
 /home/lucca/AIRHOUND/install/offboard_control/share/offboard_control/environment/ament_prefix_path.sh

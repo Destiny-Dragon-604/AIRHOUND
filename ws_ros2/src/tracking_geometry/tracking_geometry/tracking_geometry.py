@@ -8,8 +8,6 @@ from std_msgs.msg import Float64
 import numpy as np
 import tf2_ros
 
-from tracking_geometry.kalman_filter import create_filter_from_params
-
 
 class YawErrorNode(Node):
     def __init__(self):
