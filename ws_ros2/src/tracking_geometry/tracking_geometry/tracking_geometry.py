@@ -3,7 +3,6 @@ from rclpy.node import Node
 from sensor_msgs.msg import CameraInfo
 from vision_msgs.msg import Detection2DArray
 
-
 from std_msgs.msg import Float64
 import numpy as np
 import tf2_ros
@@ -22,22 +21,26 @@ class YawErrorNode(Node):
         self.cy = None
         self.max_rate = self.declare_parameter("max_rate", 1.0).value
         self.deadband = self.declare_parameter("deadband", 0.01).value
-        
+
+        # CHANGE: Dropout behavior parameters (hold last command, then decay to zero)
+        self.hold_time = self.declare_parameter("hold_time", 0.3).value  # seconds
+        self.decay_time = self.declare_parameter("decay_time", 1.0).value  # seconds
+
         # Default camera intrinsics (used if no camera_info received)
         # Based on Intel RealSense D455 @ 1280x720 with ~69° HFOV
         self.default_fx = self.declare_parameter("default_fx", 615.0).value
         self.default_fy = self.declare_parameter("default_fy", 615.0).value
         self.default_cx = self.declare_parameter("default_cx", 640.0).value  # 1280/2
         self.default_cy = self.declare_parameter("default_cy", 360.0).value  # 720/2
-        
+
         # Flag to track if we've warned about using defaults
         self.using_defaults = False
         self.camera_info_received = False
 
-        # State memory for predictive mode
+        # State memory for dropout handling
         self.last_time = None
         self.last_yaw = 0.0
-        self.last_rate = 0.0
+        self.last_rate = 0.0  # (kept for minimal change; no longer used in dropout logic)  # CHANGE
 
         # Subscribers
         self.create_subscription(
@@ -69,12 +72,12 @@ class YawErrorNode(Node):
         self.get_logger().info(
             f"Camera intrinsics received: fx={self.fx:.2f}, fy={self.fy:.2f}, cx={self.cx:.2f}, cy={self.cy:.2f}"
         )
-    
+
     def _get_intrinsics(self):
         """Get camera intrinsics, falling back to defaults if not received."""
         if self.camera_info_received:
             return self.fx, self.fy, self.cx, self.cy
-        
+
         # Use defaults and warn once
         if not self.using_defaults:
             self.get_logger().warn(
@@ -83,7 +86,7 @@ class YawErrorNode(Node):
                 f"cx={self.default_cx:.1f}, cy={self.default_cy:.1f}"
             )
             self.using_defaults = True
-        
+
         return self.default_fx, self.default_fy, self.default_cx, self.default_cy
 
     def detection_callback(self, msg: Detection2DArray):
@@ -93,7 +96,7 @@ class YawErrorNode(Node):
         if len(msg.detections) > 0:
             # Get intrinsics (from camera_info or defaults)
             fx, fy, cx, cy = self._get_intrinsics()
-            
+
             # Pick detection with highest confidence
             detection = max(msg.detections, key=lambda d: d.results[0].hypothesis.score)
             u = detection.bbox.center.position.x
@@ -115,24 +118,35 @@ class YawErrorNode(Node):
                 f"[Detection] u={u:.1f}, v={v:.1f}, ex={ex:.4f}, ey={ey:.4f} → yaw_rate={yaw_rate:.4f}"
             )
 
-            # Store for predictive mode
+            # Store for dropout handling
             self.last_time = now
             self.last_yaw = yaw_rate
+            self.last_rate = 0.0  # CHANGE: reset (predictor no longer uses last_rate)
             target_detected = True
 
-        # Predict
+        # CHANGE: Dropout handling = hold last_yaw for hold_time, then linearly decay to 0 over decay_time
         if not target_detected and self.last_time is not None:
-            dt = (now - self.last_time).nanoseconds * 1e-9
-            predicted_yaw = np.clip(
-                self.last_yaw + self.last_rate * dt, -self.max_rate, self.max_rate
-            )
-            if abs(predicted_yaw) < self.deadband:
-                predicted_yaw = 0.0
-            self.pub_yaw.publish(Float64(data=float(predicted_yaw)))
+            t_lost = (now - self.last_time).nanoseconds * 1e-9
+
+            if t_lost <= self.hold_time:
+                yaw_cmd = self.last_yaw
+                mode = "Hold"
+            elif t_lost <= (self.hold_time + self.decay_time) and self.decay_time > 0.0:
+                alpha = 1.0 - (t_lost - self.hold_time) / self.decay_time
+                yaw_cmd = alpha * self.last_yaw
+                mode = "Decay"
+            else:
+                yaw_cmd = 0.0
+                mode = "Zero"
+
+            yaw_cmd = float(np.clip(yaw_cmd, -self.max_rate, self.max_rate))
+            if abs(yaw_cmd) < self.deadband:
+                yaw_cmd = 0.0
+
+            self.pub_yaw.publish(Float64(data=yaw_cmd))
             self.get_logger().warn(
-                f"[Predictive] target lost → yaw_rate={predicted_yaw:.4f}"
+                f"[Dropout:{mode}] target lost for {t_lost:.2f}s → yaw_rate={yaw_cmd:.4f}"
             )
-            self.last_rate = predicted_yaw
 
 
 def main(args=None):
